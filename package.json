@@ -1,0 +1,17 @@
+{
+  "name": "jwt-decode-zero",
+  "version": "1.0.0",
+  "description": "Zero-dependency JWT decoder — pure client-side Base64URL decode, expiry check, claims table rendering. No network, no server, no key verification (that's intentional). Extracted from jslet.com.",
+  "main": "index.js",
+  "files": ["index.js"],
+  "scripts": { "test": "node index.test.js" },
+  "keywords": [
+    "jwt", "json-web-token", "decode", "base64url", "claims",
+    "zero-dependency", "browser", "client-side", "privacy", "no-server"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/rkingers776-boop/jwt-decode-zero.git" },
+  "homepage": "https://www.jslet.com/jwt-decoder",
+  "author": "jslet.com",
+  "license": "MIT",
+  "engines": { "node": ">=12" }
+}
